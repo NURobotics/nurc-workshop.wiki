@@ -4,6 +4,8 @@ Intro:
 
 ###Schedule and Tasks:###
 
+**Welcome to GitHub!**
+
 **Mechanical Design and Build**
 
 **Electrical Components and Soldering**
