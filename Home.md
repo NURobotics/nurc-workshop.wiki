@@ -18,4 +18,14 @@ If you're interested in learning more about the club and our projects---like our
 
 **Electrical Components and Soldering**
 
+* Soldering Your PCB
+
+* DC Motors
+
+* Line-Following Sensors
+
 **Programming**
+
+* Arduino
+
+* Line-Following and Sample Code
