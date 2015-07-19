@@ -12,6 +12,10 @@ If you're interested in learning more about the club and our projects---like our
 
 **Mechanical Design and Build**
 
+* Designing Components in OnShape
+
+* Assembling Your Robot
+
 **Electrical Components and Soldering**
 
 **Programming**
