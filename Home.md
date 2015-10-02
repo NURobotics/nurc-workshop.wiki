@@ -27,6 +27,8 @@ If you're interested in re-hosting this workshop, head over to [this page](https
 
 **Programming**
 
-* Download Software & About Arduino
+* [Download Software](https://github.com/tgdiriba/nurc-workshop/wiki/Download-Software)
 
-* Line-Following and Sample Code
+* [About Microcontrollers](https://github.com/tgdiriba/nurc-workshop/wiki/About-Microcontrollers)
+
+* [Line Following](https://github.com/tgdiriba/nurc-workshop/wiki/Line-Following) and [Sample Code](https://github.com/tgdiriba/nurc-workshop/wiki/Sample-Code)
