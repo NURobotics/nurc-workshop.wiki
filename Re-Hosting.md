@@ -1,0 +1,1 @@
+This page will tell people what supplies we used and what they'd need to prepare to host this workshop again. 
