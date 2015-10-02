@@ -1,0 +1,1 @@
+This page will tell people what software they need to download, how to update their drivers and stuff like that. 
