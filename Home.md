@@ -1,4 +1,6 @@
-Welcome to the Northwestern Robotics Club 2015 Workshop wiki!
+Welcome to the Northwestern Robotics Club 2015 Workshop wiki! 
+
+If you're re-hosting this workshop head over to this page. 
 
 Today, we'll be building a line-following robot. This project will introduce you to the basics of robotics: mechanical design (CAD), soldering and using a microcontroller board, electrical components, working with DC motors, and programming a microcontroller. By the end of this workshop, you'll have a good overview of many different aspects of robots and be more prepared to work on larger or more complex robotics projects in the future (for class, or through NU Robotics). 
 
