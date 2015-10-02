@@ -13,7 +13,7 @@ If you're interested in re-hosting this workshop, head over to this page.
 
 **Mechanical Design and Build**
 
-* Assembling Your Robot
+* [Assembling Your Robot](https://github.com/tgdiriba/nurc-workshop/wiki/Assembling-Your-Robot)
 
 * Extra Challenge: Design Your Own Wheels
 
