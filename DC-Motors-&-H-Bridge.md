@@ -9,7 +9,9 @@ So, connecting the motor to the battery makes the shaft move in one of two direc
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/H_bridge.svg/2000px-H_bridge.svg.png" width="200"/>
 <img src="https://a.pololu-files.com/picture/0J4056.200.jpg?c04dc0dba6293777436f8a523565e9e6" width="200"/>
 
-Talk about what H-bridges are, why we want them. Ideas about how they work. 
+An H-bridge is a special type of electrical circuit that allows you to switch voltages in two directions. We use a board called the [DRV8833 from Pololu](https://www.pololu.com/product/2135). This board is a packaged device that allows us to drive up to two DC motors forward and backward at various speeds. H-bridges are useful and commonly used in robotics because they allow you to change the direction and speed of multiple motors without needing to rewire electrical connections or add new batteries. 
+
+The way that our specific board works follows the diagram below. The H-bridge has two channels, one for each of your robot's motors. Let's call them motor "A" and motor "B". Half the board gets wired up to your microcontroller board (this is where the directions come in), and the other half gets wired into the battery power and your motors (this is where instructions come out). Each motor is controlled by an "enable" and a "phase" pin, which are given instructions from your microcontroller. The enable pin tells the H-bridge what speed the motor should drive at, and the phase pin tells it what direction to drive in. 
 
 <img src="https://a.pololu-files.com/picture/0J4058.600.png?9eff351b63a93064f7eaeb6b781449d6" width="500"/>
 
