@@ -4,7 +4,7 @@ Today, we'll be building a line-following robot. This project will introduce you
 
 If you're interested in learning more about the club and our projects---like our [Facebook page](https://www.facebook.com/NURoboticsClub) and check out our [website](http://nurobotics.org/). 
 
-If you're interested in re-hosting this workshop, head over to this page. 
+If you're interested in re-hosting this workshop, head over to [this page](https://github.com/tgdiriba/nurc-workshop/wiki/Re-Hosting). 
 
 
 ###Schedule and Tasks:###
@@ -15,13 +15,13 @@ If you're interested in re-hosting this workshop, head over to this page.
 
 * [Assembling Your Robot](https://github.com/tgdiriba/nurc-workshop/wiki/Assembling-Your-Robot)
 
-* Extra Challenge: Design Your Own Wheels
+* Extra Challenge: [Design Your Own Wheels](https://github.com/tgdiriba/nurc-workshop/wiki/Design-Your-Own-Wheels)
 
 **Electrical Components and Soldering**
 
-* Soldering Your PCB
+* [Assemble Your Board](https://github.com/tgdiriba/nurc-workshop/wiki/Proto-Board-Assembly)
 
-* DC Motors
+* [DC Motors & H-Bridge](https://github.com/tgdiriba/nurc-workshop/wiki/DC-Motors-&-H-Bridge)
 
 * Line-Following Sensors
 
