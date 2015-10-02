@@ -23,7 +23,9 @@ If you're interested in re-hosting this workshop, head over to [this page](https
 
 * [DC Motors & H-Bridge](https://github.com/tgdiriba/nurc-workshop/wiki/DC-Motors-&-H-Bridge)
 
-* Line-Following Sensors
+* [Line Following Sensors](https://github.com/tgdiriba/nurc-workshop/wiki/Line-Following-Sensors)
+
+
 
 **Programming**
 
