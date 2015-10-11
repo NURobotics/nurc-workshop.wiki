@@ -9,6 +9,8 @@ If you're interested in re-hosting this workshop, head over to [this page](https
 
 ###Schedule and Tasks:###
 
+** 11:30-12 Introduction, Lunch and Team Formation**
+
 **[Welcome to GitHub!](https://github.com/tgdiriba/nurc-workshop/wiki/Welcome-to-GitHub!)**
 
 **Mechanical Design and Build**
