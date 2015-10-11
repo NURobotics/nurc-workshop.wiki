@@ -4,8 +4,8 @@ Today, we'll be building a line-following robot. This project will introduce you
 
 If you're interested in learning more about the club and our projects---like our [Facebook page](https://www.facebook.com/NURoboticsClub) and check out our [website](http://nurobotics.org/). 
 
-If you're interested in re-hosting this workshop, head over to [this page](https://github.com/tgdiriba/nurc-workshop/wiki/Re-Hosting). 
 
+***
 
 ###Schedule and Tasks:###
 **[Welcome to GitHub!](https://github.com/tgdiriba/nurc-workshop/wiki/Welcome-to-GitHub!)**
@@ -34,3 +34,8 @@ If you're interested in re-hosting this workshop, head over to [this page](https
 * [About Microcontrollers](https://github.com/tgdiriba/nurc-workshop/wiki/About-Microcontrollers)
 
 * [Line Following](https://github.com/tgdiriba/nurc-workshop/wiki/Line-Following) and [Sample Code](https://github.com/tgdiriba/nurc-workshop/wiki/Sample-Code)
+  
+
+***
+
+If you're interested in re-hosting this workshop, head over to [this page](https://github.com/tgdiriba/nurc-workshop/wiki/Re-Hosting). 
