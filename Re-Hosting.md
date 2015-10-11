@@ -10,6 +10,8 @@ Here are the supplies needed to make one robot:
 
 All other components are free to use and stocked in the Mechatronics Lab (Ford B100)
 
+***
+
 
 Once you've collected your components, allot 3-6 hours to construct the robot, according to your experience level. 
 
