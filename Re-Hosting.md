@@ -1,1 +1,15 @@
-This page will tell people what supplies we used and what they'd need to prepare to host this workshop again. 
+Here are the supplies needed to make one robot: 
+* Cut out the .dxf files in this repository using 1/8'' plywood and the laser-cutter in the shop
+* attiny and programmer
+* leds
+* phototransistors
+* motors
+* spoons
+* screws
+* h-bridge
+
+All other components are free to use and stocked in the Mechatronics Lab (Ford B100)
+
+
+Once you've collected your components, allot 3-6 hours to construct the robot, according to your experience level. 
+
