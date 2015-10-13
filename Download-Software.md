@@ -6,8 +6,8 @@ Almost all the tools that we'll be using for this workshop are open source and f
 
 1. Go to the [Arduino Software Page](https://www.arduino.cc/en/Main/Software) and download the latest version (1.6.5 at the time of writing).
 2. Install the software and make note of what directory all your projects will be in. On Windows, it is typically in C:\Users\<username>\Arduino, while on Mac and Linux it is typically in ~/Arduino (~ is your home directory, i.e. /home/<username>/ on Linux).
-3. Next, we'll need to download some drivers for the Tiny AVR Programmer. Please follow the instructions for your respective OS below.<br />
-[Windows and Mac OS](https://learn.sparkfun.com/tutorials/tiny-avr-programmer-hookup-guide#driver-installation)
+3. Next, we'll need to download some drivers for the Tiny AVR Programmer. Please follow the instructions for your respective OS below.<br /><br />
+[Windows and Mac OS](https://learn.sparkfun.com/tutorials/tiny-avr-programmer-hookup-guide#driver-installation) <br />
 Linux: Fedora or Ubuntu
 Although these distributions should support the Tiny AVR programmer out of the box, you'll need to change some udev rules in order to allow non-root users to program it. udev is the device manager for most Linux systems and can be configured via a set of rules outlined in the link below though first you should make sure that you are in the dialout group. <br />
 You can do this using the following command. <br />
