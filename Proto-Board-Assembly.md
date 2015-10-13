@@ -10,11 +10,13 @@ The ATtiny85 does not have very many capabilities. Below is a diagram of the chi
 
 The blue numbers are the digital pin numbers while the red numbers are their analog id. In the Arduino library digital operations are distinguished using the blue number while analog read operations require the red number.
 
-The green PWM symbols indicate that a pin can be used as an "analog output". Rarely will a chip actually output an analog voltage. This is because all of the internal operations are digital and so analog values can only ever really be approximated by "smoothing" the digital signals. Since the footprint of these chips is so small, most of the components are left to the user.
+The green PWM symbols indicate that a pin can be used as an "analog output". Rarely will a chip actually output an analog voltage. This is because all of the internal operations are digital and so analog values can only ever really be approximated by "smoothing" the digital signals. Since the footprint of these chips is so small, most of these additional components are left to the user.
 
 The digital to analog approximation is done in this case via Pulse Width Modulation (PWM). The general concept is that by turning a digital pin on and off under a given frequency, then the percentage of the time in a given period (for the oscillating frequency) that the signal is on can be smoothed, through a capacitor for example, and used as an approximation of an analog value in the output voltage range of the digital signal. This is illustrated below.
 
 <img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/pwm.gif" style="float: center;" />
+
+Note that in the Arduino library the analogWrite function is used to generate a PWM signal on a pin which is identified by its blue digital pin number. There are 256 different PWM duty cycles (percentages) that you can specify ranging from [0-255]. You can find more about the API [here](https://www.arduino.cc/en/Reference/HomePage) under [analogWrite](https://www.arduino.cc/en/Reference/AnalogWrite).
 
 A circuit element like a capacitor is great at averaging the changes in a signal and can be hooked up in the following way to approximately convert the changing digital signal to an analog value.
 
