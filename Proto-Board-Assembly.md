@@ -1,4 +1,8 @@
-### ATtiny85
+### Overview
+
+The goal of this workshop is to build a line-following robot using a minimal set of parts. The robot will achieve motion through two DC motors whose power / speed can be independently controlled but whose direction will be fixed. Additionally, line sensing will be done using two phototransistors that will be placed at the middle of the front of the robot. They will be used to detect the brightness of the floor beneath them which will be illuminated by an LED.
+
+### ATtiny85 Microcontroller
 
 The ATtiny85 does not have very many capabilities. Below is a diagram of the chip which you'll note has only 8 pins, of which only 5 of them are programmable. The benefit of having such a minimal footprint and functionality is that these chips are very cheap ($1.67 per unit and even cheaper when bought in bulk).
 
@@ -17,6 +21,21 @@ A circuit element like a capacitor is great at averaging the changes in a signal
 ![Capacitor](https://github.com/tgdiriba/nurc-workshop/blob/master/res/capacitor.png)
 
 When used with motors, usually the PWM signal does not need to be filtered directly because the response time of the mechanical elements is so much lower than the frequency of the digital signal that this occurs naturally. 
+
+
+### Electrical Components
+
+
+
+### Protoboard
+
+
+
+### Wiring
+
+
+
+### 
 
 
 
