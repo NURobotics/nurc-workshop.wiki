@@ -8,7 +8,7 @@ The green PWM symbols indicate that a pin can be used as an "analog output". Rar
 
 The digital to analog approximation is done in this case via Pulse Width Modulation (PWM). The general concept is that by turning a digital pin on and off under a given frequency, then the percentage of the time in a given period (for the oscillating frequency) that the signal is on can be smoothed, through a capacitor for example, and used as an approximation of an analog value in the output voltage range of the digital signal. This is illustrated below.
 
-|![PWM](https://github.com/tgdiriba/nurc-workshop/blob/master/res/pwm.gif)|
+<img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/pwm.gif" align="center" />
 
 A circuit element like a capacitor is great at averaging the changes in a signal and can be hooked up in the following way to approximately convert the changing digital signal to an analog value.
 
