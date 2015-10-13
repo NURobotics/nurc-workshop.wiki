@@ -1,3 +1,5 @@
+## ATtiny85
+
 The ATtiny85 does not have very many capabilities. Below is a diagram of the chip which you'll note has only 8 pins, of which only 5 of them are programmable. The benefit of having such a minimal footprint and functionality is that these chips are very cheap ($1.67 per unit and even cheaper when bought in bulk).
 
 ![ATtiny85](https://github.com/tgdiriba/nurc-workshop/blob/master/res/attiny85.png)
@@ -16,4 +18,6 @@ A circuit element like a capacitor is great at averaging the changes in a signal
 
 When used with motors, usually the PWM signal does not need to be filtered directly because the response time of the mechanical elements is so much lower than the frequency of the digital signal that this occurs naturally. 
 
-If you've never soldered before---[check out the how to solder page](https://github.com/tgdiriba/nurc-workshop/wiki/How-to-Solder)
+
+
+If you've never soldered before --- [check out the how to solder page](https://github.com/tgdiriba/nurc-workshop/wiki/How-to-Solder)
