@@ -1,4 +1,4 @@
-## ATtiny85
+### ATtiny85
 
 The ATtiny85 does not have very many capabilities. Below is a diagram of the chip which you'll note has only 8 pins, of which only 5 of them are programmable. The benefit of having such a minimal footprint and functionality is that these chips are very cheap ($1.67 per unit and even cheaper when bought in bulk).
 
