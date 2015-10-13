@@ -45,7 +45,7 @@ LED V vs. I
 
 LED Casing
 
-<img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/led.png" style="width: 300px;" />
+[LED Casing](https://github.com/tgdiriba/nurc-workshop/blob/master/res/led.png =250x)
 
 Ohm's Law
 
