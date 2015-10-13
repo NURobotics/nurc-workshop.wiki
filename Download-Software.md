@@ -9,7 +9,7 @@ Almost all the tools that we'll be using for this workshop are open source and f
 3. Next, we'll need to download some drivers for the Tiny AVR Programmer. Please follow the instructions for your respective OS below.<br />
 [Windows and Mac OS](https://learn.sparkfun.com/tutorials/tiny-avr-programmer-hookup-guide#driver-installation)
 Linux: Fedora or Ubuntu
-Although these distributions should support the Tiny AVR programmer out of the box, you'll need to change some udev rules in order to allow non-root users to program it. udev is the device manager for most Linux systems and can be configured via a set of rules outlined in the link below. You should make sure that you are in the dialout group first. <br />
+Although these distributions should support the Tiny AVR programmer out of the box, you'll need to change some udev rules in order to allow non-root users to program it. udev is the device manager for most Linux systems and can be configured via a set of rules outlined in the link below though first you should make sure that you are in the dialout group. <br />
 You can do this using the following command. <br />
 sudo usermod -a -G dialout [username] <br />
 [Instructions](https://learn.adafruit.com/usbtinyisp/avrdude)
