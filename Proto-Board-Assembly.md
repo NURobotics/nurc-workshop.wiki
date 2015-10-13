@@ -30,10 +30,24 @@ We will need to following electrical components:
 + [2 Phototransistors](http://www.digikey.com/product-detail/en/SFH%20310-2%2F3/475-1443-ND/1228089)
 + [10K Potentiometer](http://www.digikey.com/product-detail/en/3386P-1-103TLF/3386P-103TLF-ND/1232547)
 + [Battery Screw Terminal](https://www.sparkfun.com/products/10571)
-+ [AVR DIP Socket](https://www.sparkfun.com/products/7937)
++ [DIP Socket](https://www.sparkfun.com/products/7937)
 + [5V Regulator (LM7805)](http://www.digikey.com/product-detail/en/LM7805CT/LM7805CT-ND/458698)
 + [9V Battery Connector Leads](https://www.sparkfun.com/products/91)
 + [9V Battery](http://www.digikey.com/product-detail/en/6LF22XWA%2FB/P687-ND/5067196)
+
+The primary components are the phototransistors, LEDs, and the 5V regulator.
+
+The main thing you should know about the LED is that it is a very efficient way of producing light and is really easy to use. It stands for Light Emitting Diode and essentially does what it sounds. By applying a current through a diode (which is unidirectional) the LED will emit photons. Be careful not to apply too much current though because they're very prone to burning. This is because LEDs don't follow the typical linear voltage to current curve you may be familiar with through Ohm's Law where V=IR. They are more exponential as you can see from below.
+
+LED V vs. I
+
+![LED V vs. I](https://github.com/tgdiriba/nurc-workshop/blob/master/res/led-vi.jpg)
+
+LED Casing
+
+![LED Casing](https://github.com/tgdiriba/nurc-workshop/blob/master/res/led.png)
+
+Ohm's Law
 
 #### Motor Control
 
