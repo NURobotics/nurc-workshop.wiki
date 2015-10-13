@@ -41,11 +41,9 @@ The main thing you should know about the LED is that it is a very efficient way 
 
 LED V vs. I
 
-![LED V vs. I](https://github.com/tgdiriba/nurc-workshop/blob/master/res/led-vi.jpg)
+![LED V vs. I]("https://github.com/tgdiriba/nurc-workshop/blob/master/res/led-vi.jpg")
 
 ![LED Casing]("https://github.com/tgdiriba/nurc-workshop/blob/master/res/led.png")
-
-Ohm's Law
 
 #### Motor Control
 
