@@ -25,6 +25,18 @@ When used with motors, usually the PWM signal does not need to be filtered direc
 
 ### Electrical Components
 
+We will need to following electrical components:
++ [LED](https://www.sparkfun.com/products/9979)
++ [2 Phototransistors](http://www.digikey.com/product-detail/en/SFH%20310-2%2F3/475-1443-ND/1228089)
++ [10K Potentiometer](http://www.digikey.com/product-detail/en/3386P-1-103TLF/3386P-103TLF-ND/1232547)
++ [Battery Screw Terminal](https://www.sparkfun.com/products/10571)
++ [AVR DIP Socket](https://www.sparkfun.com/products/7937)
++ [5V Regulator (LM7805)](http://www.digikey.com/product-detail/en/LM7805CT/LM7805CT-ND/458698)
++ [9V Battery Connector Leads](https://www.sparkfun.com/products/91)
++ [9V Battery](http://www.digikey.com/product-detail/en/6LF22XWA%2FB/P687-ND/5067196)
+
+#### Motor Control
+
 
 
 ### Protoboard
@@ -32,10 +44,6 @@ When used with motors, usually the PWM signal does not need to be filtered direc
 
 
 ### Wiring
-
-
-
-### 
 
 
 
