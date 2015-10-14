@@ -85,7 +85,7 @@ Essentially, using this chip you are able to control the speed, via PWM, and dir
 
 Voltage regulators (VRegs) are important components that transform an input voltage into a target output voltage. The simplest VReg is a linear VReg whose key property is that the power dissipated by dropping the input voltage to the output voltage is given by the voltage difference between the output and input times the current draw (P=IV). This means that you shouldn't have too large of a difference in the two voltages in order to avoid overheating the element. It's for this reason that typically large metal heat sinks are attached to this class of VRegs. Further detail can be found in the datasheets though they typically follow the layout as shown from the LM7805 below.
 
-<img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/vreg.png" />
+<img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/vreg.png" width="400" />
 
 
 ### Circuit Diagram
