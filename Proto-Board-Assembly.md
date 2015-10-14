@@ -118,8 +118,22 @@ In larger projects where you are certain about the circuit and want to polish th
 
 For this project we'll use small protoboards to put together the circuit with instructions for how to do so in the next section.
 
-### Wiring
+### Soldering and Wiring
 
+You should first make sure that you have all the materials needed for the protoboard.
++ 1 DIP Socket
++ 1 LED
++ 1 330 Ohm Resistor
++ 2 0.1uF Capacitors
++ 1 DRV8835 H-Bridge
++ 1 LM7805 5V Regulator
++ 2 Phototransistors
++ 1 10K Potentiometer
++ 1 Battery Screw Terminal
++ 1 9V Battery Connector
++ 1 9V Battery
++ 1 Protoboard
 
+Although the order in which you solder components doesn't typically matter very much, 
 
 If you've never soldered before --- [check out the how to solder page](https://github.com/tgdiriba/nurc-workshop/wiki/How-to-Solder)
