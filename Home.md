@@ -32,10 +32,15 @@ If you're interested in learning more about the club and our projects, like our 
 
 * [Download Software](https://github.com/tgdiriba/nurc-workshop/wiki/Download-Software)
 
-* [About Microcontrollers](https://github.com/tgdiriba/nurc-workshop/wiki/About-Microcontrollers)
+* [Microcontrollers Introduction](https://github.com/tgdiriba/nurc-workshop/wiki/About-Microcontrollers)
 
-* [Line Following](https://github.com/tgdiriba/nurc-workshop/wiki/Line-Following) and [Sample Code](https://github.com/tgdiriba/nurc-workshop/wiki/Sample-Code)
-  
+* [Arduino IDE Basics](https://github.com/tgdiriba/nurc-workshop/wiki/Arduino-IDE-Basics)
+
+* [C++ Programming Basics](https://github.com/tgdiriba/nurc-workshop/wiki/C++-Programming-Basics)
+
+* [Arduino Libraries](https://github.com/tgdiriba/nurc-workshop/wiki/Arduino-Libraries)
+
+* [Line Following](https://github.com/tgdiriba/nurc-workshop/wiki/Line-Following)
 
 ***
 
