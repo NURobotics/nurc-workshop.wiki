@@ -108,9 +108,15 @@ There are there primary ways to build the circuit for assembly. The first, and p
 
 <img src="http://hades.mech.northwestern.edu/images/7/70/Solderlessbreadboard.gif" height="500" />
 
-The second possible way of building the circuit is using a protoboard or perfboard. These have very similar electrical layouts as the breadboard but are PCBs that require you to solder on components instead of plugging them in using wire. The advantage here is that your circuit is more stable and doesn't suffer from the problem of wires popping off due to stress. The disadvantage is that it is more difficult to debug and change the circuit around, which a breadboard affords you. Protoboards usually look that the one below.
+The second possible way of building the circuit is using a protoboard or perfboard. These have very similar electrical layouts as the breadboard but are PCBs that require you to solder on components instead of plugging them in using wire. The advantage here is that your circuit is more stable and doesn't suffer from the problem of wires popping off due to stress. The disadvantage is that it is more difficult to debug and change the circuit around, which a breadboard affords you. Protoboards usually look that the one below and have visible wire traces that make it easy to determine how ports are interconnected.
 
 <img src="https://cdn.sparkfun.com//assets/parts/2/0/5/9/08812-02-L.jpg" width="300" />
+
+In larger projects where you are certain about the circuit and want to polish the design, you would have a PCB made (Printed Circuit Board). A PCB though requires you to use a CAD program to generate special [Gerber](https://en.wikipedia.org/wiki/Gerber_format) files that are used by machines to produce the circuit layer by layer through a chemical process. We used EagleCAD as it is free and has many [tutorials available](https://www.youtube.com/watch?v=1AXwjZoyNno) that make it easy to get started though other options may become more accessible and provide more features. You can pick any manufacturer for the PCB though [Advanced Circuits](http://www.4pcb.com/) is pretty well known for giving good student discounts.
+
+<img src="http://www.expresspcb.com/wp-content/uploads/2015/06/PhotoProtoProPCB1_800.jpg" width=300" />
+
+For this project we'll use small protoboards to put together the circuit with instructions for how to do so in the next section.
 
 ### Wiring
 
