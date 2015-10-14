@@ -82,6 +82,12 @@ The way that our specific board works follows the diagram below. The H-bridge ha
 
 Essentially, using this chip you are able to control the speed, via PWM, and direction, via GPIO, of each motor independently without having to worry about the large current draw burning the ATtiny85 because you can supply a separate power source / current path for the motors.
 
+### **Voltage Regulator**
+
+Voltage regulators (VRegs) are ways of transforming an input voltage into a target output voltage. The simplest VReg is a linear VReg whose key property is that the power dissipated by dropping the input voltage to the output voltage is given by the produce of the voltage drop to the current draw (P=IV). This means that you shouldn't have too large of a difference in the two voltages to avoid overheating the element. This is the main reason for the large metal heat sinks that are a part of this class of VRegs. Further detail can be found in the datasheets.
+
+
+
 ### Protoboard
 
 
