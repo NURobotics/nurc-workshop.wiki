@@ -25,7 +25,7 @@ If you're interested in learning more about the club and our projects, like our 
 
 **Electrical Components and Soldering**
 
-* [Assemble Your Board](https://github.com/tgdiriba/nurc-workshop/wiki/Proto-Board-Assembly)
+* [Assemble Your Board](https://github.com/tgdiriba/nurc-workshop/wiki/Protoboard-Assembly)
 
 
 **Programming**
