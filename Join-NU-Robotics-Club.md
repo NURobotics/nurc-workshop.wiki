@@ -4,4 +4,4 @@ Now that you're set up with GitHub and Git you can request to get added to the N
 
 <img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/ros-logo.png" width="250" /><img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/darwin-op.jpg" width="250" />
 
-To join the org you must ask a project lead or someone with code access to add you.
+<br />To join the org you must ask a project lead or someone with code access to add you.
