@@ -56,7 +56,7 @@ Most microcontrollers don't allow you to measure current but instead are only ab
 One common way to determine a voltage using a current is to place a resistor in parallel. Using Ohmm's law, V=IR, so this relationship can be used to not only produce a voltage for the current, but if you know the range of currents that you want to sense you can calibrate the resistors to ensure that the voltage is within it.
 
 ### **What are DC motors? How do we use them?**
-<img src="https://cdn.sparkfun.com//assets/parts/1/0/5/6/1/13302-01a.jpg" width="200" height="200" />    
+<img src="https://cdn.sparkfun.com//assets/parts/1/0/5/6/1/13302-01a.jpg" width="200" height="200" align="middle" />    
 A DC Motor is an electrical machine that converts electrical energy to mechanical energy. If you connect one lead of the motor to one terminal of your battery and connect the other motor lead to the other battery terminal, you'll notice that the shaft starts spinning. Try reversing which lead connects to the battery where. What happens? 
 
 [Our motors](https://www.sparkfun.com/products/13302) have gearboxes on them  (the yellow plastic casing protects it) that translate the motion of the motor's shaft (inside the gearbox) to the large white shaft that sticks out from the gearbox. These motors are designed to be used with small mobile robots and the gearbox allows the motors to be mounted more easily and for the motion of the shaft to be more accessible. 
