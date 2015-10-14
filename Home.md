@@ -22,10 +22,6 @@ If you're interested in learning more about the club and our projects---like our
 
 * [Assemble Your Board](https://github.com/tgdiriba/nurc-workshop/wiki/Proto-Board-Assembly)
 
-* [DC Motors & H-Bridge](https://github.com/tgdiriba/nurc-workshop/wiki/DC-Motors-&-H-Bridge)
-
-* [Line Following Sensors](https://github.com/tgdiriba/nurc-workshop/wiki/Line-Following-Sensors)
-
 
 **Programming**
 
