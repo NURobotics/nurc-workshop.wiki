@@ -14,7 +14,7 @@ If you're interested in learning more about the club and our projects---like our
 
 * [Assembling Your Robot](https://github.com/tgdiriba/nurc-workshop/wiki/Assembling-Your-Robot)
 
-* Extra Challenge: [Design Your Own Wheels](https://github.com/tgdiriba/nurc-workshop/wiki/Design-Your-Own-Wheels)
+* [Extra Challenge: Design Your Own Wheels](https://github.com/tgdiriba/nurc-workshop/wiki/Design-Your-Own-Wheels)
 
 
 
