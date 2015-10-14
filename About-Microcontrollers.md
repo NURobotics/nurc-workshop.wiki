@@ -16,6 +16,6 @@ A microcontroller is a very small computer. NU Robotics and other organizations 
 * Microcontrollers can do a wide variety of things, but most of them involve interacting with the world through some inputs and outputs. Microcontrollers can read sensors and set output according to these readings, control LED displays to make pictures and animations, and even control machines like motors and pumps. We'll be using our microcontrollers today to read sensors, evaluate this data and then control motors according to our sensor readings.  
 
 ***
-If you're interested in learning more about micrcontrollers, [ME 333](http://hades.mech.northwestern.edu/index.php/ME_333_Introduction_to_Mechatronics) is a course where you learn to use and program PICs and use them to control motors and other devices. EECS also has several microcontroller project design courses. 
+If you're interested in learning more about micrcontrollers, [ME 333](http://hades.mech.northwestern.edu/index.php/ME_333_Introduction_to_Mechatronics) is a course where you learn to use and program PICs and use them to control motors and other devices. EECS also has several microcontroller project design courses like EECS 395/495 Embedded Systems, EECS 346 Microprocessor System Design, and EECS 347 Microprocessor Systems Projects. 
 
 If you're interested in learning more about microcontrollers on your own---try programming your ATtiny chip to do something other than drive your robot, or look into getting an Arduino starter kit. 
