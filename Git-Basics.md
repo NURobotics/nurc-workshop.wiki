@@ -4,7 +4,7 @@ The original creator of Git is Linus Torvalds, who if you aren't familiar with h
 
 <img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/linus-git.jpg" width="500" />
 
-In order to install the Git client on your machine, please follow the official instructions [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
+In order to install the Git client on your machine, please follow the official instructions [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git). Note that if you are one Windows, you'll need to install the Git client as a separate program in order to be able to run all the commands used later. GitHub does provide a graphical interface as well which you're free to use, though we won't assume you'll be using it and encourage you to pick up some command line basics.
 
 Although you should also go through the [official tutorials](https://git-scm.com/doc) on the Git website (they even provide a free ebook named "Pro Git"), below are some of the most used commands that you can use to get started. If you need to know something more about Git you can either consult the man page or look it up online.
 
