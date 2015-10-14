@@ -45,7 +45,7 @@ LED I vs. V
 
 ![LED V vs. I](https://github.com/tgdiriba/nurc-workshop/blob/master/res/led-vi.jpg)
 
-![LED Casing](https://github.com/tgdiriba/nurc-workshop/blob/master/res/led.png)
+<img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/led.png" width="300" />
 
 One more helpful tip is that the short end of an LED is the anode (negative), while the longer end is the cathode (positive).
 
@@ -55,7 +55,7 @@ Most microcontrollers don't allow you to measure current but instead are only ab
 
 One common way to determine a voltage using a current is to place a resistor in parallel. Using Ohmm's law, V=IR, so this relationship can be used to not only produce a voltage for the current, but if you know the range of currents that you want to sense you can calibrate the resistors to ensure that the voltage is within it.
 
-## **What are DC motors? How do we use them?**
+### **What are DC motors? How do we use them?**
 <img src="https://cdn.sparkfun.com//assets/parts/1/0/5/6/1/13302-01a.jpg" width="200" height="200" />    
 A DC Motor is an electrical machine that converts electrical energy to mechanical energy. If you connect one lead of the motor to one terminal of your battery and connect the other motor lead to the other battery terminal, you'll notice that the shaft starts spinning. Try reversing which lead connects to the battery where. What happens? 
 
@@ -63,11 +63,12 @@ A DC Motor is an electrical machine that converts electrical energy to mechanica
 
 So, connecting the motor to the battery makes the shaft move in one of two directions. What would happen if we connected the motor to a less powerful battery? What if we wanted to use this motor in a way such that we don't have to keep switching which leads go where to change which way the motor runs? These are all problems that can be solved by using an H-bridge. 
 
-## **Motor Control: What's an H-bridge? How do we use it?**
+### **Motor Control: What's an H-bridge? How do we use it?**
 
 Whenever you are working with electronics you should keep in mind the operating parameters of your components. In particular, the ATtiny85 microcontroller, whose datahsheet can be found [here](https://github.com/tgdiriba/nurc-workshop/blob/master/res/Atmel-2586-AVR-8-bit-Microcontroller-ATtiny25-ATtiny45-ATtiny85_Datasheet.pdf), has an overall current limit of 200mA, and a peak of 40mA per pin. Motors are current hogs and can be difficult to power directly through a microcontroller because of the large variations in current that they use. That's why it's typical to instead control them using H-bridges. They are more complex to describe here, although they mainly use diodes and transistors, so below are a few links that you should look into the learn more about them and how they work.
 
 [Details on diodes and transistors](http://hades.mech.northwestern.edu/index.php/Diodes_and_Transistors)
+
 [Details on H-bridges](http://www.societyofrobots.com/schematics_h-bridgedes.shtml)
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/H_bridge.svg/2000px-H_bridge.svg.png" width="200"/>
