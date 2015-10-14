@@ -8,14 +8,19 @@ If you're interested in learning more about the club and our projects, like our 
 ***
 
 ###Schedule and Tasks:###
-**[Welcome to GitHub!](https://github.com/tgdiriba/nurc-workshop/wiki/Welcome-to-GitHub!)**
+**GitHub**
+
+* [Welcome!](https://github.com/tgdiriba/nurc-workshop/wiki/Welcome-to-GitHub!)
+
+* [Git Basics](https://github.com/tgdiriba/nurc-workshop/wiki/Git-Basics)
+
+* [Join NU Robotics Club](https://github.com/tgdiriba/nurc-workshop/wiki/Join-NU-Robotics-Club)
 
 **Mechanical Design and Build**
 
 * [Assembling Your Robot](https://github.com/tgdiriba/nurc-workshop/wiki/Assembling-Your-Robot)
 
 * [Extra: Design Your Own Wheels](https://github.com/tgdiriba/nurc-workshop/wiki/Design-Your-Own-Wheels)
-
 
 
 **Electrical Components and Soldering**
