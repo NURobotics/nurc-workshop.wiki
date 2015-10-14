@@ -6,7 +6,7 @@ The goal of this workshop is to build a line-following robot using a minimal set
 
 The ATtiny85 does not have very many capabilities. Below is a diagram of the chip which you'll note has only 8 pins, of which only 5 of them are programmable. The benefit of having such a minimal footprint and functionality is that these chips are very cheap ($1.67 per unit and even cheaper when bought in bulk).
 
-<img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/attiny85.png" width="500" />
+<img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/attiny85.png" width="400" />
 
 The blue numbers are the digital pin numbers while the red numbers are their analog id. In the Arduino library digital operations are distinguished using the blue number while analog read operations require the red number.
 
@@ -20,7 +20,7 @@ Note that in the Arduino library the analogWrite function is used to generate a 
 
 A circuit element like a capacitor is great at averaging the changes in a signal and can be hooked up in the following way to approximately convert the changing digital signal to an analog value.
 
-<img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/capacitor.png" width="500" />
+<img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/capacitor.png" width="400" />
 
 When used with motors, usually the PWM signal does not need to be filtered directly because the response time of the mechanical elements is so much lower than the frequency of the digital signal that this occurs naturally. 
 
@@ -45,7 +45,7 @@ LED I vs. V
 
 ![LED V vs. I](https://github.com/tgdiriba/nurc-workshop/blob/master/res/led-vi.jpg)
 
-<img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/led.png" width="500" />
+<img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/led.png" width="400" />
 
 One more helpful tip is that the short end of an LED is the anode (negative), while the longer end is the cathode (positive).
 
@@ -57,7 +57,7 @@ One common way to determine a voltage using a current is to place a resistor in 
 
 ### **What are DC motors? How do we use them?**
 
-<img src="https://cdn.sparkfun.com//assets/parts/1/0/5/6/1/13302-01a.jpg" width="500" />
+<img src="https://cdn.sparkfun.com//assets/parts/1/0/5/6/1/13302-01a.jpg" width="400" />
 
 A DC Motor is an electrical machine that converts electrical energy to mechanical energy. If you connect one lead of the motor to one terminal of your battery and connect the other motor lead to the other battery terminal, you'll notice that the shaft starts spinning. Try reversing which lead connects to the battery where. What happens? 
 
@@ -73,12 +73,12 @@ Whenever you are working with electronics you should keep in mind the operating 
 
 [Details on H-bridges](http://www.societyofrobots.com/schematics_h-bridgedes.shtml)
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/H_bridge.svg/2000px-H_bridge.svg.png" width="500"/>
-<img src="https://a.pololu-files.com/picture/0J4056.200.jpg?c04dc0dba6293777436f8a523565e9e6" width="500"/>
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/H_bridge.svg/2000px-H_bridge.svg.png" width="400"/>
+<img src="https://a.pololu-files.com/picture/0J4056.200.jpg?c04dc0dba6293777436f8a523565e9e6" width="400"/>
 
 The way that our specific board works follows the diagram below. The H-bridge has two channels, one for each of your robot's motors. Let's call them motor "A" and motor "B". Half the board gets wired up to your microcontroller board (this is where the directions come in), and the other half gets wired into the battery power and your motors (this is where instructions come out). Each motor is controlled by an "enable" and a "phase" pin, which are given instructions from your microcontroller. The enable pin tells the H-bridge what speed the motor should drive at, and the phase pin tells it what direction to drive in. 
 
-<img src="https://a.pololu-files.com/picture/0J4058.600.png?9eff351b63a93064f7eaeb6b781449d6" width="500"/>
+<img src="https://a.pololu-files.com/picture/0J4058.600.png?9eff351b63a93064f7eaeb6b781449d6" width="400"/>
 
 Essentially, using this chip you are able to control the speed, via PWM, and direction, via GPIO, of each motor independently without having to worry about the large current draw burning the ATtiny85 because you can supply a separate power source / current path for the motors.
 
@@ -110,11 +110,11 @@ There are there primary ways to build the circuit for assembly. The first, and p
 
 The second possible way of building the circuit is using a protoboard or perfboard. These have very similar electrical layouts as the breadboard but are PCBs that require you to solder on components instead of plugging them in using wire. The advantage here is that your circuit is more stable and doesn't suffer from the problem of wires popping off due to stress. The disadvantage is that it is more difficult to debug and change the circuit around, which a breadboard affords you. Protoboards usually look that the one below and have visible wire traces that make it easy to determine how ports are interconnected.
 
-<img src="https://cdn.sparkfun.com//assets/parts/2/0/5/9/08812-02-L.jpg" width="300" />
+<img src="https://cdn.sparkfun.com//assets/parts/2/0/5/9/08812-02-L.jpg" width="400" />
 
 In larger projects where you are certain about the circuit and want to polish the design, you would have a PCB made (Printed Circuit Board). A PCB though requires you to use a CAD program to generate special [Gerber](https://en.wikipedia.org/wiki/Gerber_format) files that are used by machines to produce the circuit layer by layer through a chemical process. We used EagleCAD as it is free and has many [tutorials available](https://www.youtube.com/watch?v=1AXwjZoyNno) that make it easy to get started though other options may become more accessible and provide more features. You can pick any manufacturer for the PCB though [Advanced Circuits](http://www.4pcb.com/) is pretty well known for giving good student discounts.
 
-<img src="http://www.expresspcb.com/wp-content/uploads/2015/06/PhotoProtoProPCB1_800.jpg" width=500" />
+<img src="http://www.expresspcb.com/wp-content/uploads/2015/06/PhotoProtoProPCB1_800.jpg" width=400" />
 
 For this project we'll use small protoboards to put together the circuit with instructions for how to do so in the next section.
 
