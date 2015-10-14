@@ -18,4 +18,4 @@ A microcontroller is a very small computer. NU Robotics and other organizations 
 ***
 If you're interested in learning more about micrcontrollers, [ME 333](http://hades.mech.northwestern.edu/index.php/ME_333_Introduction_to_Mechatronics) is a course where you learn to use and program PICs and use them to control motors and other devices. EECS also has several microcontroller project design courses like EECS 395/495 Embedded Systems, EECS 346 Microprocessor System Design, and EECS 347 Microprocessor Systems Projects. 
 
-If you're interested in learning more about microcontrollers on your own---try programming your ATtiny chip to do something other than drive your robot, or look into getting an Arduino starter kit. 
+If you're interested in learning more about microcontrollers on your own, try programming your ATtiny chip to do something other than drive your robot, or look into getting an Arduino Uno starter kit.
