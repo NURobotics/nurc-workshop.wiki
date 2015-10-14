@@ -106,11 +106,11 @@ Given a circuit diagram, we should be able to go through one by one and put toge
 
 There are there primary ways to build the circuit for assembly. The first, and possibly the easiest one, is using a breadboard. Breadboards are meant to make hooking up different elements with wires really easy and are never permanent allowing you to change the circuit and reuse the breadboard. Details for how to use them can be found in the Northwestern Mechatronics Wiki page [here](http://hades.mech.northwestern.edu/index.php/Using_Solderless_Breadboard).
 
-<img src="http://hades.mech.northwestern.edu/images/7/70/Solderlessbreadboard.gif" />
+<img src="http://hades.mech.northwestern.edu/images/7/70/Solderlessbreadboard.gif" height="500" />
 
 The second possible way of building the circuit is using a protoboard or perfboard. These have very similar electrical layouts as the breadboard but are PCBs that require you to solder on components instead of plugging them in using wire. The advantage here is that your circuit is more stable and doesn't suffer from the problem of wires popping off due to stress. The disadvantage is that it is more difficult to debug and change the circuit around, which a breadboard affords you. Protoboards usually look that the one below.
 
-<img src="https://cdn.sparkfun.com//assets/parts/2/0/5/9/08812-02-L.jpg" />
+<img src="https://cdn.sparkfun.com//assets/parts/2/0/5/9/08812-02-L.jpg" width="300" />
 
 ### Wiring
 
