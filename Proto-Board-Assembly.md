@@ -41,8 +41,7 @@ The primary components are the phototransistors, LEDs, and the 5V regulator.
 
 The main thing you should know about the LED is that it is a very efficient way of producing light and is really easy to use. It stands for Light Emitting Diode and essentially does what it sounds. By applying a current through a diode (which is unidirectional) the LED will emit photons. Be careful not to apply too much current though because they're very prone to burning up through power dissipation. This is because LEDs don't follow the typical linear voltage to current curve you may be familiar with through Ohm's Law where V=IR. They are more exponential as you can see from below.
 
-LED V vs. I
-
+LED I vs. V
 ![LED V vs. I](https://github.com/tgdiriba/nurc-workshop/blob/master/res/led-vi.jpg)
 
 ![LED Casing](https://github.com/tgdiriba/nurc-workshop/blob/master/res/led.png)
