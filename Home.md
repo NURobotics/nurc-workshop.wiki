@@ -20,6 +20,7 @@ If you're interested in learning more about the club and our projects, like our 
 
 * [Assembling Your Robot](https://github.com/tgdiriba/nurc-workshop/wiki/Assembling-Your-Robot)
 
+* [Extra: Designing Components in OnShape](https://github.com/tgdiriba/nurc-workshop/wiki/Extra:-Designing-Components-in-Onshape)
 * [Extra: Design Your Own Wheels](https://github.com/tgdiriba/nurc-workshop/wiki/Extra:-Design-Your-Own-Wheels)
 
 
