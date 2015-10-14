@@ -10,7 +10,7 @@ If you're interested in learning more about the club and our projects, like our 
 ###Schedule and Tasks:###
 **GitHub**
 
-* [Welcome!](https://github.com/tgdiriba/nurc-workshop/wiki/Welcome-to-GitHub!)
+* [Welcome!](https://github.com/tgdiriba/nurc-workshop/wiki/Welcome!)
 
 * [Git Basics](https://github.com/tgdiriba/nurc-workshop/wiki/Git-Basics)
 
