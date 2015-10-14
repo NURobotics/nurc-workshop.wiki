@@ -133,7 +133,16 @@ You should first make sure that you have all the materials needed for the protob
 + 1 9V Battery Connector
 + 1 9V Battery
 + 1 Protoboard
++ Sets of female Header pins for the H-Bridge, power ports, and ATtiny85 pins.
 
-Although the order in which you solder components doesn't typically matter very much, 
+In case you've never soldered before, you should go through the following posts, [without demonstrations](http://hades.mech.northwestern.edu/index.php/How_to_solder), and [with demonstrations](http://hades.mech.northwestern.edu/index.php/EDI_Bootcamp), to familiarize yourself and practice on some wire (putting two together).
 
-If you've never soldered before --- [check out the how to solder page](https://github.com/tgdiriba/nurc-workshop/wiki/How-to-Solder)
+Although the order in which you solder components doesn't typically matter very much, below is a suggested order that may make it easier to solder the components. You should make sure that you know where everything is placed before you begin soldering anything in order to avoid mistakes down the line.
+
+1. DIP Socket
+2. H-bridge female headers
+3. ...
+
+Additionally, below is a suggested wiring pattern.
+
+!WIRING PATTERN!
