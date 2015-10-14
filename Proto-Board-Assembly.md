@@ -84,13 +84,29 @@ Essentially, using this chip you are able to control the speed, via PWM, and dir
 
 ### **Voltage Regulator**
 
-Voltage regulators (VRegs) are ways of transforming an input voltage into a target output voltage. The simplest VReg is a linear VReg whose key property is that the power dissipated by dropping the input voltage to the output voltage is given by the produce of the voltage drop to the current draw (P=IV). This means that you shouldn't have too large of a difference in the two voltages to avoid overheating the element. This is the main reason for the large metal heat sinks that are a part of this class of VRegs. Further detail can be found in the datasheets.
+Voltage regulators (VRegs) are important components that transform an input voltage into a target output voltage. The simplest VReg is a linear VReg whose key property is that the power dissipated by dropping the input voltage to the output voltage is given by the voltage difference between the output and input times the current draw (P=IV). This means that you shouldn't have too large of a difference in the two voltages in order to avoid overheating the element. It's for this reason that typically large metal heat sinks are attached to this class of VRegs. Further detail can be found in the datasheets though they typically follow the layout as shown from the LM7805 below.
+
+<img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/vreg.png" />
 
 
+### Circuit Diagram
 
-### Protoboard
+Now that you've gained an understanding of the different analog and digital components that we'll be using, the next step is to put everything together! There are many places to start, but typically you'll want to have a full circuit diagram illustrating how everything is connected and potentially other important things to know when building and using the circuit.
+
+Circuit diagrams follow a pretty standard format with many of the symbols of many of the parts you may want to use found at this [tutorial by Sparkfun](https://learn.sparkfun.com/tutorials/how-to-read-a-schematic).
+
+There aren't too many different symbols in this particular circuit because everything is relatively simple though it's handy to know many of them to be able to read and understand other circuits from datasheets.
+
+!CIRCUIT DIAGRAM!
 
 
+### Breadboard vs. Protoboard vs. PCB
+
+Given a circuit diagram, we should be able to go through one by one and put together a fully function circuit in no time. Wait, this isn't actually true, because most circuits take time to assemble unless that step is done for you using a pick and place machine. For this project, part of the value is gained by assembling the parts and get exposed to them in a more direct way, though for a larger, more long-term, project this could be a better and more viable option. 
+
+There are there primary ways to build the circuit for assembly. The first, and possibly the easiest one, is using a breadboard. Breadboards are meant to make hooking up different elements with wires really easy and are never permanent allowing you to change the circuit and reuse the breadboard. Details for how to use them can be found in the Northwestern Mechatronics Wiki page [here](http://hades.mech.northwestern.edu/index.php/Using_Solderless_Breadboard).
+
+<img src="http://hades.mech.northwestern.edu/images/7/70/Solderlessbreadboard.gif" />
 
 ### Wiring
 
