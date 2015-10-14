@@ -43,7 +43,7 @@ The main thing you should know about the LED is that it is a very efficient way 
 
 LED I vs. V
 
-![LED V vs. I](https://github.com/tgdiriba/nurc-workshop/blob/master/res/led-vi.jpg)
+<img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/led-vi.jpg" width="400" />
 
 <img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/led.png" width="400" />
 
@@ -73,8 +73,7 @@ Whenever you are working with electronics you should keep in mind the operating 
 
 [Details on H-bridges](http://www.societyofrobots.com/schematics_h-bridgedes.shtml)
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/H_bridge.svg/2000px-H_bridge.svg.png" width="400"/>
-<img src="https://a.pololu-files.com/picture/0J4056.200.jpg?c04dc0dba6293777436f8a523565e9e6" width="400"/>
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/H_bridge.svg/2000px-H_bridge.svg.png" width="250"/><img src="https://a.pololu-files.com/picture/0J4056.200.jpg?c04dc0dba6293777436f8a523565e9e6" width="250"/>
 
 The way that our specific board works follows the diagram below. The H-bridge has two channels, one for each of your robot's motors. Let's call them motor "A" and motor "B". Half the board gets wired up to your microcontroller board (this is where the directions come in), and the other half gets wired into the battery power and your motors (this is where instructions come out). Each motor is controlled by an "enable" and a "phase" pin, which are given instructions from your microcontroller. The enable pin tells the H-bridge what speed the motor should drive at, and the phase pin tells it what direction to drive in. 
 
