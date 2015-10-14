@@ -34,8 +34,8 @@ git checkout [-b] B
 git remote -v
 
 # Adds all of the changes that you've made to the current local
-# branch in the current folder (given by .) to the local branch to the "stage"
-# (which is used to determine what changes to actually commit).
+# branch in the current folder (given by .) to the local branch to the
+# "stage" (which is used to determine what changes to actually commit).
 git add . -A
 
 # Commits all the changes that have been added to stage for the
@@ -46,8 +46,8 @@ git commit -am "Possibly short or long but useful commit message"
 # into the local master branch.
 git pull origin master
 
-# Pushes the committed changes in the local master branch to the remote master
-# branch in origin.
+# Pushes the committed changes in the local master branch to the remote
+# master branch in origin.
 git push origin master
 
 # Merges the local branch B into the currently checked-out local branch.
