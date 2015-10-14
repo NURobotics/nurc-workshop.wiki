@@ -16,7 +16,7 @@ The digital to analog approximation is done in this case via Pulse Width Modulat
 
 <img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/pwm.gif" style="float: center;" />
 
-Note that in the Arduino library the analogWrite function is used to generate a PWM signal on a pin which is identified by its blue digital pin number. There are 256 different PWM duty cycles (percentages) that you can specify ranging from [0-255]. You can find more about the API [here](https://www.arduino.cc/en/Reference/HomePage) under [analogWrite](https://www.arduino.cc/en/Reference/AnalogWrite).
+Note that in the Arduino library the analogWrite function is used to generate a PWM signal on a pin which is identified by its blue digital pin number. There are 256 different PWM duty cycles (percentages) that you can specify ranging from 0, off, to 255, on. You can find more about the API [here](https://www.arduino.cc/en/Reference/HomePage) under [analogWrite](https://www.arduino.cc/en/Reference/AnalogWrite).
 
 A circuit element like a capacitor is great at averaging the changes in a signal and can be hooked up in the following way to approximately convert the changing digital signal to an analog value.
 
@@ -39,7 +39,7 @@ We will need to following electrical components:
 
 The primary components are the phototransistors, LEDs, and the 5V regulator.
 
-The main thing you should know about the LED is that it is a very efficient way of producing light and is really easy to use. It stands for Light Emitting Diode and essentially does what it sounds. By applying a current through a diode (which is unidirectional) the LED will emit photons. Be careful not to apply too much current though because they're very prone to burning. This is because LEDs don't follow the typical linear voltage to current curve you may be familiar with through Ohm's Law where V=IR. They are more exponential as you can see from below.
+The main thing you should know about the LED is that it is a very efficient way of producing light and is really easy to use. It stands for Light Emitting Diode and essentially does what it sounds. By applying a current through a diode (which is unidirectional) the LED will emit photons. Be careful not to apply too much current though because they're very prone to burning up through power dissipation. This is because LEDs don't follow the typical linear voltage to current curve you may be familiar with through Ohm's Law where V=IR. They are more exponential as you can see from below.
 
 LED V vs. I
 
@@ -47,9 +47,28 @@ LED V vs. I
 
 ![LED Casing](https://github.com/tgdiriba/nurc-workshop/blob/master/res/led.png)
 
+One more helpful tip is that the short end of an LED is the anode (negative), while the longer end is the cathode (positive).
+
+Phototransistors work in much the same way but instead of emitting photos, they allow for the passage of a unidirectional (via the diode) current when bombarded with photons. This means that a fully illuminated phototransistors has a very small forward resistance while an unilluminated one will have too high of a resistance to allow for the passage of current.
+
+Most microcontrollers don't allow you to measure current but instead are only able to sample the voltages at their pins using what is known as an ADC (Analog to Digital Converter). This is because it is much easier to do so and requires less electronics. You can learn more about it [here](http://www.microcontrollerboard.com/analog-to-digital-converter.html), but the gist is that for most projects, you'll need to find a way to convert whatever real world signal that you are interested in into an easy to read voltage within the operating range of your device (in this case [0-5]V).
+
+One common way to determine a voltage using a current is to place a resistor in parallel. Using Ohmm's law, V=IR, so this relationship can be used to not only produce a voltage for the current, but if you know the range of currents that you want to sense you can calibrate the resistors to ensure that the voltage is within it.
+
 #### Motor Control
 
+Whenever you are working with electronics you should keep in mind the operating parameters of your components. In particular, the ATtiny85 microcontroller, whose datahsheet can be found [here](https://github.com/tgdiriba/nurc-workshop/blob/master/res/Atmel-2586-AVR-8-bit-Microcontroller-ATtiny25-ATtiny45-ATtiny85_Datasheet.pdf), has an overall current limit of 200mA, and a peak of 40mA per pin. Motors are current hogs and can be difficult to power directly through a microcontroller because of the large variations in current that they use. That's why it's typical to instead control them using H-bridges. They are more complex to describe here, although they mainly use diodes and transistors, so below are a few links that you should look into the learn more about them and how they work.
 
+[Details on diodes and transistors](http://hades.mech.northwestern.edu/index.php/Diodes_and_Transistors)
+[Details on H-bridges](http://www.societyofrobots.com/schematics_h-bridgedes.shtml)
+
+We'll be applying an H-bridge that can support two motors in this robot. It is the [DRV885 from Pololu](https://www.pololu.com/product/2135). 
+
+DRV885 H-bridge
+
+![]()
+
+Essentially, using this chip you are able to control the speed, via PWM, and direction, via GPIO, of each motor independently without having to worry about the large current draw burning the ATtiny85 because you can supply a separate power source / current path for the motors.
 
 ### Protoboard
 
