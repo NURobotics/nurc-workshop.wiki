@@ -53,4 +53,8 @@ git push origin master
 # Merges the local branch B into the currently checked-out local branch.
 git merge B
 
+# View the git man page which enumerates the meaning of all the command
+# line flags.
+man git
+
 ```
