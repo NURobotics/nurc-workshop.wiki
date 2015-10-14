@@ -108,6 +108,10 @@ There are there primary ways to build the circuit for assembly. The first, and p
 
 <img src="http://hades.mech.northwestern.edu/images/7/70/Solderlessbreadboard.gif" />
 
+The second possible way of building the circuit is using a protoboard or perfboard. These have very similar electrical layouts as the breadboard but are PCBs that require you to solder on components instead of plugging them in using wire. The advantage here is that your circuit is more stable and doesn't suffer from the problem of wires popping off due to stress. The disadvantage is that it is more difficult to debug and change the circuit around, which a breadboard affords you. Protoboards usually look that the one below.
+
+<img src="https://cdn.sparkfun.com//assets/parts/2/0/5/9/08812-02-L.jpg" />
+
 ### Wiring
 
 
