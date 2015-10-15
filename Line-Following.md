@@ -19,11 +19,9 @@ FSMs are used everywhere in computer systems. This is because they are determini
 3. A set of outputs for each state.
 4. An initial state.
 
-The current states for the LineFollower are ON_COURSE, FAR_LEFT, FAR_RIGHT, and OFF_COURSE. The state transitions are given by the diagram below.
+The current states for the LineFollower are ON_COURSE, FAR_LEFT, FAR_RIGHT, and OFF_COURSE. The state transition table and diagram are given below.
 
 !STATE TRANSITION DIAGRAM!
-
-Also, below is a table of the outputs for each state, which in this case consists of the wheel 
 
 |Current State        |Left Color |Right Color |Next State   |
 |---------------------|-----------|------------|-------------|
@@ -43,6 +41,15 @@ Also, below is a table of the outputs for each state, which in this case consist
 |OFF_COURSE           |White      |Black       |FAR_LEFT     |
 |OFF_COURSE           |Black      |White       |FAR_RIGHT    |
 |OFF_COURSE           |White      |White       |OFF_COURSE   |
+
+Also, below is a table of the outputs for each state, which in this case consists of the wheel 
+
+|Current State        |Left Wheel Speed |Right Wheel Speed |
+|---------------------|-----------------|------------------|
+|ON_COURSE            |100%             |100%              |
+|FAR_LEFT             |100%             |50%               |
+|FAR_RIGHT            |50%              |100%              |
+|OFF_COURSE           |0%               |0%                |
 
 Feel free to modify this FSM to be more robust, though it should be a minimal working system that you can use to implement the state_update function. 
 
