@@ -12,6 +12,5 @@ All other components are free to use and stocked in the Mechatronics Lab (Ford B
 
 ***
 
-
-Once you've collected your components, allot 3-6 hours to construct the robot, according to your experience level. 
+Once you've collected your components, allot around 6 hours (according to your level of experience) to construct the robots mechanical, electrical, and software systems.
 
