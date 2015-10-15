@@ -13,3 +13,4 @@ Although these distributions should support the Tiny AVR programmer out of the b
 You can do this using the following command. <br />
 sudo usermod -a -G dialout [username] <br />
 [Instructions](https://learn.adafruit.com/usbtinyisp/avrdude)
+4. The drivers allow for your computer to recognize and communicate with the programmer, however, the Arduino IDE still needs to be configured to register the ATtiny85 as a target device. Instructions for how to set this up can be found [here](http://highlowtech.org/?p=1695) and require an updated version of the Arduino IDE (at least 1.6.5).
