@@ -1,4 +1,4 @@
-Welcome to the NU Robotics Club line following workshop! This is GitHub, were we host a lot of our code and wikis.
+Welcome to the NU Robotics Club line following workshop! This is GitHub, where we host a lot of our code and wikis.
 
 It's a great resource that helps you store, manage, and collaborate with others on programs and documents. Additionally you may want to open source a project you've worked or feature the work you've done to possible employer. Additionally, we as a club frequently use GitHub in order to collaborate on our robotics projects. The first thing you'll want to do is [sign up for your own GitHub account](https://github.com/join). Accounts are free and allow you to create as many public repositories as you want. You can also apply for a [student account](https://education.github.com/pack), which not only allows you to create a couple private repositories but also gives you benefits in a lot of other sponsored technologies.
 
