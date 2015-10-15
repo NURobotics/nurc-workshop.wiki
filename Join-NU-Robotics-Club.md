@@ -1,4 +1,4 @@
-Now that you're set up with GitHub and Git you can request to get added to the NU Robotics Club org on GitHub if you plan on contributing to a project's codebase or starting a new one. Some things we've working on include ROS, Arduino, ChipKIT, and a bit of Darwin-OP.
+Now that you're set up with GitHub and Git you can request to get added to the NU Robotics Club org on GitHub if you plan on contributing to a project's codebase or starting a new one. Some things we've worked on include ROS, Arduino, ChipKIT, and a bit of Darwin-OP.
 
 <img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/microchip-logo.png" width="250" /><img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/arduino-logo.png" width="250" />
 
