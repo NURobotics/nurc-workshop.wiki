@@ -27,10 +27,22 @@ Also, below is a table of the outputs for each state, which in this case consist
 
 |Current State        |Left Color |Right Color |Next State   |
 |---------------------|-----------|------------|-------------|
-|ON_COURSE            |
-|FAR_LEFT             |
-|FAR_RIGHT            |
-|OFF_COURSE           |
+|ON_COURSE            |Black      |Black       |ON_COURSE    |
+|ON_COURSE            |White      |Black       |FAR_LEFT     |
+|ON_COURSE            |Black      |White       |FAR_RIGHT    |
+|ON_COURSE            |White      |White       |OFF_COURSE   |
+|FAR_LEFT             |Black      |Black       |ON_COURSE    |
+|FAR_LEFT             |White      |Black       |FAR_LEFT     |
+|FAR_LEFT             |Black      |White       |FAR_RIGHT    |
+|FAR_LEFT             |White      |White       |FAR_LEFT     |
+|FAR_RIGHT            |Black      |Black       |ON_COURSE    |
+|FAR_RIGHT            |White      |Black       |FAR_LEFT     |
+|FAR_RIGHT            |Black      |White       |FAR_RIGHT    |
+|FAR_RIGHT            |White      |White       |FAR_RIGHT    |
+|OFF_COURSE           |Black      |Black       |ON_COURSE    |
+|OFF_COURSE           |White      |Black       |FAR_LEFT     |
+|OFF_COURSE           |Black      |White       |FAR_RIGHT    |
+|OFF_COURSE           |White      |White       |OFF_COURSE   |
 
 Feel free to modify this FSM to be more robust, though it should be a minimal working system that you can use to implement the state_update function. 
 
