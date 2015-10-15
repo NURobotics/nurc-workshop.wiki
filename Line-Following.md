@@ -13,6 +13,7 @@ The sensor update reads the voltages from the phototransistors and determines wh
 ### *Finite State Machines*
 
 FSMs are used everywhere in computer systems. This is because they are deterministic, easy to specify, and modular. There are three main things you need to specify for an FSM.
+
 1. A set of states.
 2. A set of state transition functions for each state.
 3. An initial state.
