@@ -37,7 +37,7 @@ If you're interested in learning more about the club and our projects, like our 
 
 * [Arduino IDE Basics](https://github.com/tgdiriba/nurc-workshop/wiki/Arduino-IDE-Basics)
 
-* [C++ Programming Basics](https://github.com/tgdiriba/nurc-workshop/wiki/C++-Programming-Basics)
+* [C++ Programming Basics](https://github.com/tgdiriba/nurc-workshop/wiki/Cpp-Programming-Basics)
 
 * [Arduino Libraries](https://github.com/tgdiriba/nurc-workshop/wiki/Arduino-Libraries)
 
