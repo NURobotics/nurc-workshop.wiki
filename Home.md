@@ -45,4 +45,4 @@ If you're interested in learning more about the club and our projects, like our 
 
 ***
 
-If you're interested in re-hosting this workshop, head over to [this page](https://github.com/tgdiriba/nurc-workshop/wiki/Re-Hosting). 
+If you're interested in re-hosting this workshop, head over to [this page](https://github.com/tgdiriba/nurc-workshop/wiki/ReHosting). 
