@@ -17,5 +17,5 @@ FSMs are used everywhere in computer systems. This is because they are determini
 2. A set of state transition functions for each state.
 3. An initial state.
 
-The current states for the LineFollower are ON_COURSE, FAR_LEFT, FAR_RIGHT, OFF_COURSE. The state transitions are given by the diagram below.
+The current states for the LineFollower are ON_COURSE, FAR_LEFT, FAR_RIGHT, and OFF_COURSE. The state transitions are given by the diagram below.
 
