@@ -12,11 +12,25 @@ The sensor update reads the voltages from the phototransistors and determines wh
 
 ### *Finite State Machines*
 
-FSMs are used everywhere in computer systems. This is because they are deterministic, easy to specify, and modular. There are three main things you need to specify for an FSM.
+FSMs are used everywhere in computer systems. This is because they are deterministic, easy to specify, and modular. There are typically four main things you need to specify for an FSM.
 
 1. A set of states.
 2. A set of state transition functions for each state.
-3. An initial state.
+3. A set of outputs for each state.
+4. An initial state.
 
 The current states for the LineFollower are ON_COURSE, FAR_LEFT, FAR_RIGHT, and OFF_COURSE. The state transitions are given by the diagram below.
+
+!STATE TRANSITION DIAGRAM!
+
+Also, below is a table of the outputs for each state, which in this case consists of the wheel 
+
+|Current State        |Left Color |Right Color |Next State   |
+|---------------------|-----------|------------|-------------|
+|ON_COURSE            |
+|FAR_LEFT             |
+|FAR_RIGHT            |
+|OFF_COURSE           |
+
+Feel free to modify this FSM to be more robust, though it should be a minimal working system that you can use to implement the state_update function. 
 
