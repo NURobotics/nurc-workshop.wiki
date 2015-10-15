@@ -6,3 +6,50 @@ After soldering your board and putting together all of the mechanical parts into
 
 After testing that all the components are programmable, you'll also want to tune the different parameters for your robot. Although everyone should have the same circuit, depending on lighting conditions or various other factors, the thresholds that you use for the phototransistors in detecting color (black vs. white), or the motor duty cycle scaling factors will need to be adjusted (one motor may operate slightly different than another because they are cheap). There is also a calibration sketch (calibrate.ino) that will help you do this by running through a couple of different values that you specify for a certain amount of time making it easier to determine what parameters seem to work the best.
 
+### *Arduino Sketch Format*
+
+By now, you'll have noticed that each sketch has had two function defined for you. Both the void setup() and void loop() functions are predefined because of the fact that most embedded programs follow the same structure shown below.
+
+```C++
+
+// Static global variables.
+// ...
+int g_var;
+
+void main() {
+  // One time configuration code.
+  // ...
+  while (true) {
+    // Never-ending loop typically performing updates in a feedback loop.
+    // ...
+  }
+}
+
+```
+
+Essentially the Arduino IDE abstracts this structure into a void setup() and void loop() functions which behave similar the code below.
+
+```C++
+
+// Static global variables.
+// ...
+int g_var;
+
+void setup() {
+  // One time configuration code.
+  // ...
+}
+
+void loop() {
+  // Never-ending loop typically performing updates in a feedback loop.
+  // ...
+}
+
+void main() {
+  setup();
+  while (true) {
+    loop();
+  }
+}
+
+```
