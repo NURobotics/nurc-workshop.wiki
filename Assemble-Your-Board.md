@@ -96,7 +96,7 @@ Circuit diagrams follow a pretty standard format with many of the symbols of man
 
 There aren't too many different symbols in this particular circuit because everything is relatively simple though it's handy to know many of them to be able to read and understand other circuits from datasheets.
 
-<img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/line_follower_schematic.png" width="500" />
+<img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/line_follower_schematic.png" />
 
 
 ### Breadboard vs. Protoboard vs. PCB
