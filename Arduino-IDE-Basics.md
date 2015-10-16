@@ -27,7 +27,7 @@ void main() {
 
 ```
 
-Essentially the Arduino IDE abstracts this structure into a void setup() and void loop() functions which behave similar the code below.
+Essentially the Arduino IDE abstracts this structure into a void setup() and void loop() functions which behave similar to the code below.
 
 ```C++
 
