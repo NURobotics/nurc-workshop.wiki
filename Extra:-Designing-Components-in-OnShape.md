@@ -28,5 +28,5 @@ To learn some of the basics of working with CAD, we'll be making custom wheels f
 <img src="http://blog.gxsc.com/.a/6a00d8349cbbac69e201a73dbc26fb970d-pi" width="400" />
 ***
 
-If you're interested in learning more about OnShape and how to make more complex components, check out [OnShape's own tutorials](https://www.onshape.com/learn/tutorials). If you're interested in learning more about CAD in general in a more structured setting---check out ME 240 or any of Segal's SolidWorks design courses. 
+If you're interested in learning more about OnShape and how to make more complex components, check out [OnShape's own tutorials](https://www.onshape.com/learn/tutorials). If you're interested in learning more about CAD in general in a more structured setting, check out ME 240 or any of Segal's SolidWorks design courses. 
 
