@@ -98,6 +98,8 @@ There aren't too many different symbols in this particular circuit because every
 
 <img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/line_follower_schematic.png" />
 
+You can right-click on the image to open it separately in case it is too small.
+
 
 ### Breadboard vs. Protoboard vs. PCB
 
