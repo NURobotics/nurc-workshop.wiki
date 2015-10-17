@@ -140,10 +140,17 @@ In case you've never soldered before, you should go through the following posts,
 
 Although the order in which you solder components doesn't typically matter very much, below is a suggested order that may make it easier to solder the components. You should make sure that you know where everything is placed before you begin soldering anything in order to avoid mistakes down the line.
 
-1. DIP Socket
+1. H-bridge
 2. H-bridge female headers
-3. ...
+3. ATtiny85 DIP socket
 
-Additionally, below is a suggested wiring pattern.
+Below are some images of an example solder job.
 
-!WIRING PATTERN!
+_Top Down_
+<img src="" width="500" />
+
+_Bottom Up_
+<img src="" width="500" />
+
+_Side View_
+<img src="" width="500" />
