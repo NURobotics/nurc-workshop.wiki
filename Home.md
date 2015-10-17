@@ -18,7 +18,7 @@ If you're interested in learning more about the club and our projects, like our 
 
 **Mechanical Design and Build**
 
-* [Assembling Your Robot](https://github.com/tgdiriba/nurc-workshop/wiki/Assembling-Your-Robot)
+* [Assemble Your Robot](https://github.com/tgdiriba/nurc-workshop/wiki/Assemble-Your-Robot)
 
 * [Extra: Designing Components in OnShape](https://github.com/tgdiriba/nurc-workshop/wiki/Extra:-Designing-Components-in-Onshape)
 
