@@ -12,13 +12,9 @@ Below is a list with an accompanying image of the laser-cut parts that you'll ne
 Follow the following steps for assembly:
 
 1. Attach the front face to the robot's base and glue it in place.
-
 <img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/assembly_2.jpg" width="500" />
-
 2. Add the inner motor mounts and glue them.
-
 <img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/assembly_3.jpg" width="500" />
-
 3. Add the back face on the opposide from the motor mounts.
 
 <img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/assembly_4.jpg" width="500" />
