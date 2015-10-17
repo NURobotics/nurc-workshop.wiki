@@ -141,8 +141,15 @@ In case you've never soldered before, you should go through the following posts,
 Although the order in which you solder components doesn't typically matter very much, below is a suggested order that may make it easier to solder the components. You should make sure that you know where everything is placed before you begin soldering anything in order to avoid mistakes down the line.
 
 1. H-bridge
-2. H-bridge female headers
+2. H-bridge 8 female headers (4 on each side)
 3. ATtiny85 DIP socket
+4. ATtiny85 4 female header
+5. Potentiometer
+6. Pushbutton
+7. Resistors
+8. Power terminal
+9. Voltage regulator
+10. Extra power rails
 
 Below are some images of an example solder job.
 
