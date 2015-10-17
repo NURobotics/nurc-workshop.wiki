@@ -147,10 +147,10 @@ Although the order in which you solder components doesn't typically matter very 
 Below are some images of an example solder job.
 
 _Top Down_
-<img src="" width="500" />
+<img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/solder_up.jpg" width="500" />
 
 _Bottom Up_
-<img src="" width="500" />
+<img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/solder_down.jpg" width="500" />
 
 _Side View_
-<img src="" width="500" />
+<img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/solder_side.jpg" width="500" />
