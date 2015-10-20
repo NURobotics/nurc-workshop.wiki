@@ -11,6 +11,8 @@ Below is a list with an accompanying image of the laser-cut parts that you'll ne
 + Hot Glue Stick
 + 2 Wide Rubber Bands
 + Super Glue for Rubber to Wood
++ 2 Nuts
++ 2 Bolts
 
 <img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/assembly_1.jpg" width="500" />
 
@@ -30,3 +32,5 @@ Follow the following steps for assembly:
 <img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/assembly_7.jpg" width="500" />
 7. Super glue the rubber bands to the outside of the wheels and let them set.
 <img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/assembly_8.jpg" width="500" />
+8. Fix the motors in place using the nuts and bolts.
+<img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/assembly_9.jpg" width="500" />
