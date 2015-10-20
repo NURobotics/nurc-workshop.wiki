@@ -9,6 +9,8 @@ Below is a list with an accompanying image of the laser-cut parts that you'll ne
 + 1 Spoon
 + Hot Glue Gun
 + Hot Glue Stick
++ 2 Wide Rubber Bands
++ Super Glue for Rubber to Wood
 
 <img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/assembly_1.jpg" width="500" />
 
@@ -26,3 +28,5 @@ Follow the following steps for assembly:
 <img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/assembly_6.jpg" width="500" />
 6. Use the hot glue gun to glue the plastic spoon onto the back of the chassis to act as a third caster wheel.
 <img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/assembly_7.jpg" width="500" />
+7. Super glue the rubber bands to the outside of the wheels and let them set.
+<img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/assembly_8.jpg" width="500" />
