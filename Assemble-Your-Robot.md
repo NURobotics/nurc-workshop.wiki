@@ -34,3 +34,6 @@ Follow the following steps for assembly:
 <img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/assembly_8.jpg" width="500" />
 8. Fix the motors in place using the nuts and bolts.
 <img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/assembly_9.jpg" width="500" />
+
+Now you're done! Here's a fully assembled bot:
+<img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/assembly_10.jpg" width="500" />
