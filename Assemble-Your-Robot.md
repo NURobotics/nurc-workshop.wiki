@@ -6,6 +6,9 @@ Below is a list with an accompanying image of the laser-cut parts that you'll ne
 + 1 Robot Base
 + 1 Small Back Face
 + 1 Large Front Face
++ 1 Spoon
++ Hot Glue Gun
++ Hot Glue Stick
 
 <img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/assembly_1.jpg" width="500" />
 
@@ -21,3 +24,5 @@ Follow the following steps for assembly:
 <img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/assembly_5.jpg" width="500" />
 5. Add the wheels to the motor axles and install motors as shown. Secure the motors with a bolt and nut.
 <img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/assembly_6.jpg" width="500" />
+6. Use the hot glue gun to glue the plastic spoon onto the back of the chassis to act as a third caster wheel.
+<img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/assembly_7.jpg" width="500" />
