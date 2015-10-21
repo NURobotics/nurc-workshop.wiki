@@ -32,5 +32,6 @@ Follow the following steps for assembly:
 <img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/assembly_7.jpg" width="500" />
 7. Super glue the rubber bands to the outside of the wheels and let them set.
 <img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/assembly_8.jpg" width="500" />
+
 Now you're done! Here's a fully assembled bot:
 <img src="https://github.com/tgdiriba/nurc-workshop/blob/master/res/assembly_9.jpg" width="500" />
